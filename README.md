@@ -7,7 +7,6 @@ Previously worked at Tesla, Version 1, and Cerner.
 Master’s in Software Engineering from The University of Texas at Arlington.
 
 Passionate about building scalable software, exploring new technologies, and gaming.
----
 
 ## Skills
 
